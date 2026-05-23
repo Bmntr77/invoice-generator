@@ -202,9 +202,7 @@ export default function Home() {
     doc.text("A/N     : I GEDE MANTRE BIMANTARA GIRI", 14, currentY + 21);
 
     // Signature (right)
-    if (signatureBase64 !== "YOUR_BASE64_SIGNATURE_HERE") {
-      doc.addImage(signatureBase64, "PNG", 155, currentY, 40, 25);
-    }
+    doc.addImage(signatureBase64, "PNG", 155, currentY, 40, 25);
     doc.setLineWidth(0.3);
     doc.line(155, currentY + 30, 196, currentY + 30);
     doc.setFont("helvetica", "normal");
