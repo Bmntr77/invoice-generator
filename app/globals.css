@@ -1,3 +1,21 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Native controls (date picker, scrollbars, select menus) follow the theme. */
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+/* Plain `border` classes default to gray-200; give them a dark-friendly colour.
+   :where() keeps specificity at zero so border-* utilities still win. */
+@layer base {
+  :where(html.dark) *,
+  :where(html.dark) ::before,
+  :where(html.dark) ::after {
+    border-color: #1f2937;
+  }
+}
